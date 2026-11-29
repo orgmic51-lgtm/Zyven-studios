@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Zyven Studios creates tools and plugins for better Minecraft server experiences.">
+  <title>Zyven Studios — Minecraft Plugin Development</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Zyven Studios home">
+      <span class="brand-mark">Z</span><span>ZYVEN<span class="brand-light"> STUDIOS</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="navMenu">
+      <a href="#home">Home</a><a href="#plugins">Plugins</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#plugins">Explore plugins <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> INDEPENDENT MINECRAFT DEVELOPMENT</div>
+        <h1>Build better.<br><span>Play different.</span></h1>
+        <p class="hero-lead">We create practical, polished Minecraft plugins that help server owners build smoother and more memorable experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#plugins">Explore our work <span>→</span></a>
+          <a class="button button-quiet" href="#about">Meet the studio</a>
+        </div>
+        <div class="hero-note"><span class="tiny-dot"></span> Built for server owners and communities</div>
+      </div>
+      <div class="hero-art" aria-label="Abstract cyan Zyven Studios graphic">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-core"><span>Z</span></div>
+        <div class="floating-card card-top"><span class="card-icon">⌘</span><span><b>PLUGIN DEVELOPMENT</b><small>Tools made with purpose</small></span></div>
+        <div class="floating-card card-bottom"><span class="status-icon">✓</span><span><b>SERVER-READY IDEAS</b><small>Designed for real communities</small></span></div>
+        <div class="art-grid"></div>
+      </div>
+    </section>
+
+    <section class="stats section-wrap">
+      <div><strong>01</strong><span>Independent studio</span></div>
+      <div><strong>MC</strong><span>Minecraft focused</span></div>
+      <div><strong>∞</strong><span>Ideas in development</span></div>
+    </section>
+
+    <section class="section-wrap plugins-section" id="plugins">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE WORK</div><h2>Featured <span>projects.</span></h2></div>
+        <p>A growing collection of tools and systems for Minecraft servers.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card featured">
+          <div class="project-top"><span class="project-symbol">AH</span><span class="project-status status-dev">IN DEVELOPMENT</span></div>
+          <div class="project-art art-auction"><span>AUCTION</span><i>↗</i></div>
+          <div class="project-info"><div class="project-type">SERVER UTILITY</div><h3>ZyvenAH</h3><p>A clean auction-house experience designed to make player trading easier to manage.</p><div class="tag-row"><span>Paper</span><span>Economy</span><span>GUI</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-symbol">ZS</span><span class="project-status status-dev">IN DEVELOPMENT</span></div>
+          <div class="project-art art-core"><span>CORE SYSTEM</span><i>⌘</i></div>
+          <div class="project-info"><div class="project-type">SERVER SYSTEM</div><h3>ZYVENSHITS</h3><p>A server-core project focused on bringing useful management features together.</p><div class="tag-row"><span>Paper</span><span>Core</span><span>Utilities</span></div></div>
+        </article>
+        <article class="project-card placeholder-card">
+          <div class="project-top"><span class="project-symbol">+</span><span class="project-status status-soon">COMING SOON</span></div>
+          <div class="project-art art-next"><span>NEXT PROJECT</span><i>✳</i></div>
+          <div class="project-info"><div class="project-type">IN THE WORKSHOP</div><h3>Something new</h3><p>New ideas are being explored. Check back for future releases and updates.</p><div class="tag-row"><span>More soon</span></div></div>
+        </article>
+      </div>
+      <p class="project-disclaimer">Project names and descriptions are editable placeholders. Update release status and download links before publishing.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="section-wrap about-layout">
+        <div><div class="eyebrow">WHO WE ARE</div><h2>Small studio.<br><span>Big server ideas.</span></h2></div>
+        <div class="about-copy"><p>Zyven Studios is an independent development brand focused on Minecraft server plugins and useful community tools.</p><p>Our goal is simple: make server management clearer, gameplay systems more enjoyable, and plugin experiences easier to use.</p><a href="#contact" class="text-link">Have a project in mind? <span>→</span></a></div>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <div class="contact-panel">
+        <div class="eyebrow">LET'S CONNECT</div>
+        <h2>Have an idea<br>for your <span>server?</span></h2>
+        <p>Questions, feedback, or collaboration ideas? Get in touch with Zyven Studios.</p>
+        <a class="button button-primary" href="mailto:contact@zyvenstudios.com">Contact the studio <span>↗</span></a>
+        <small>Replace this email address with your real contact email before launch.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home"><span class="brand-mark">Z</span><span>ZYVEN<span class="brand-light"> STUDIOS</span></span></a>
+    <span>© <span id="year"></span> Zyven Studios. All rights reserved.</span>
+    <a href="#home" class="back-top">Back to top ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
